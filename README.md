@@ -20,6 +20,17 @@ A computing student starting from scratch, learning software development by buil
 
 ---
 
+#### 学习与免费工具 · Free Dev & Learning Links
+
+给同样刚起步的人整理的几个免费微软学习资源 / A few free Microsoft learning resources for beginners:
+
+- **Free AI Applied Skills Credential · 免费 AI 实操证书** — 零代码在线沙盒实操（约 30 分钟），通过可拿微软官方数字徽章 / Free hands-on lab credential: [Streamline business workflows with AI chat](https://learn.microsoft.com/credentials/applied-skills/streamline-business-workflows-with-ai-chat/?wt.mc_id=studentamb_708570)
+- **Azure for Students · 学生免费云额度** — 学校邮箱认证、免信用卡，`$100` 额度可用 12 个月 / $100 in Azure credit for students, no credit card: [Azure for Students](https://azure.microsoft.com/free/students/?wt.mc_id=studentamb_708570)
+- **VS Code** — 免费开源的代码编辑器 / Free & open-source code editor: [code.visualstudio.com](https://code.visualstudio.com/?wt.mc_id=studentamb_708570)
+- **Microsoft Copilot Learning Hub · Copilot 学习中心** — 微软官方 Copilot 入门与文档 / Microsoft's official Copilot guidance & docs: [learn.microsoft.com/copilot](https://learn.microsoft.com/copilot/?wt.mc_id=studentamb_708570)
+
+---
+
 #### Tools & Learning Stack · 接触中的技术
 
 `Kotlin` · `Jetpack Compose` · `Material 3` · `Android` · `Python` · `AI-assisted Dev`
